@@ -394,16 +394,15 @@ function Footer() {
           <div className="col">
             <p className="foot-heading">Contact</p>
             <ul>
-              <li><a href="mailto:hello@alphaecons.sg">hello@alphaecons.sg</a></li>
-              <li><a href="https://t.me/alphaecons" target="_blank" rel="noopener">Telegram @alphaecons</a></li>
+              <li><a href="mailto:hello@alphaecons.com">hello@alphaecons.com</a></li>
             </ul>
           </div>
           <div className="col">
             <p className="foot-heading">Social</p>
             <ul>
-              <li><a href="https://instagram.com/alphaecons" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://instagram.com/alpha.econs" target="_blank" rel="noopener">Instagram @alpha.econs</a></li>
               <li><a href="https://tiktok.com/@alphaecons" target="_blank" rel="noopener">TikTok</a></li>
-              <li><a href="https://xiaohongshu.com/" target="_blank" rel="noopener">小红书 / RedNote</a></li>
+              <li><a href="https://www.xiaohongshu.com/user/profile/11565539809" target="_blank" rel="noopener">RedNote alphaecons</a></li>
             </ul>
           </div>
         </div>
@@ -427,7 +426,11 @@ export default function Home() {
     description:
       "H1 and H2 A-Level Economics tuition for JC students in Singapore. Concepts taught intuitively, exam structure mastered methodically.",
     areaServed: "Singapore",
-    sameAs: ["https://instagram.com/alphaecons", "https://tiktok.com/@alphaecons"],
+    sameAs: [
+      "https://instagram.com/alpha.econs",
+      "https://tiktok.com/@alphaecons",
+      "https://www.xiaohongshu.com/user/profile/11565539809",
+    ],
   };
 
   return (

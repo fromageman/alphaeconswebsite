@@ -35,7 +35,7 @@ export default function TermsPage() {
         </p>
         <h2>Contact</h2>
         <p>
-          For terms or booking questions, email <a href="mailto:hello@alphaecons.sg">hello@alphaecons.sg</a>.
+          For terms or booking questions, email <a href="mailto:hello@alphaecons.com">hello@alphaecons.com</a>.
         </p>
       </div>
     </main>

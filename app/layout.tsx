@@ -66,8 +66,6 @@ const prePaintScript = `
 `;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const enableAnalytics = process.env.VERCEL === "1";
-
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <head>
@@ -75,7 +73,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         {children}
-        {enableAnalytics ? <Analytics /> : null}
+        <Analytics />
       </body>
     </html>
   );

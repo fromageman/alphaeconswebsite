@@ -35,7 +35,7 @@ export default function PrivacyPage() {
         </p>
         <h2>Contact</h2>
         <p>
-          For privacy requests, email <a href="mailto:hello@alphaecons.sg">hello@alphaecons.sg</a>.
+          For privacy requests, email <a href="mailto:hello@alphaecons.com">hello@alphaecons.com</a>.
         </p>
       </div>
     </main>
