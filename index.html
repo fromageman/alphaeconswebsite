@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AlphaEcons — Singapore's most engaging JC Economics tuition</title>
+  <meta name="description" content="H1 & H2 A-Level Economics tuition for JC students in Singapore. Concepts taught intuitively, exam structure mastered methodically." />
+  <meta name="theme-color" content="#0E2545" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0A1426" media="(prefers-color-scheme: dark)" />
+
+  <!-- pre-paint theme so we don't flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("alpha-theme"); // "light" | "dark" | null (=system)
+        var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var dark = saved === "dark" || (saved === null && sysDark);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        var savedAccent = localStorage.getItem("alpha-accent") || "emerald";
+        document.documentElement.setAttribute("data-accent", savedAccent);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =====================================================================
+     NAV
+     ===================================================================== -->
+<header class="nav" id="topnav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="AlphaEcons home">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logo-mark.png" alt="" width="40" height="40" />
+      </span>
+      <span class="brand-word"><span class="word-a">alpha</span><span class="word-b">econs</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How we teach</a>
+      <a href="#syllabus">Syllabus</a>
+      <a href="#results">Results</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a href="#wizard-root" class="btn btn-primary">Sign up <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- =====================================================================
+     HERO
+     ===================================================================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow"><span class="pulse"></span> Now enrolling students for AY 2026</span>
+        <h1>
+          Singapore's most <span class="accent-word">engaging</span> JC Economics tuition.
+        </h1>
+        <p class="lede">
+          H1 &amp; H2 Economics, taught through stories you'll <span class="ink-underline">remember</span> — not keywords you'll forget. Then drilled into the exam structures that score.
+        </p>
+        <div class="cta-row">
+          <a href="#wizard-root" class="btn btn-primary btn-lg">Book a free consultation <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          <a href="#how" class="btn btn-ghost btn-lg">See how we teach</a>
+        </div>
+        <div class="micro"><span class="dot"></span> Free 30-min consultation · No commitment · Online or in-person</div>
+      </div>
+
+      <!-- Hero visual: a sleek supply/demand market -->
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-art-grid"></div>
+        <svg viewBox="0 0 500 525" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="gSupplyStroke" x1="0" x2="1" y1="1" y2="0">
+              <stop offset="0%"   stop-color="var(--accent)" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="1"/>
+            </linearGradient>
+            <linearGradient id="gDemandStroke" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%"   stop-color="var(--accent-2)" stop-opacity="1"/>
+              <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.55"/>
+            </linearGradient>
+            <radialGradient id="gEqGlow" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0%"   stop-color="var(--accent)"  stop-opacity="0.45"/>
+              <stop offset="60%"  stop-color="var(--accent)"  stop-opacity="0.10"/>
+              <stop offset="100%" stop-color="var(--accent)"  stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Axes with arrow-tipped ends -->
+          <g stroke="currentColor" stroke-opacity="0.24" stroke-width="1.25" stroke-linecap="round">
+            <line x1="82" y1="68"  x2="82"  y2="450"/>
+            <line x1="82" y1="450" x2="460" y2="450"/>
+          </g>
+          <g fill="currentColor" fill-opacity="0.40">
+            <path d="M82 60 L77 70 L87 70 Z"/>
+            <path d="M468 450 L458 445 L458 455 Z"/>
+          </g>
+
+          <!-- Soft equilibrium glow -->
+          <circle cx="260" cy="260" r="110" fill="url(#gEqGlow)"/>
+
+          <!-- Demand: smooth, downward-sloping curve from top-left to bottom-right -->
+          <path d="M 92 110 C 192 180, 346 362, 446 432"
+                fill="none" stroke="url(#gDemandStroke)" stroke-width="4" stroke-linecap="round"
+                style="filter: drop-shadow(0 4px 12px color-mix(in oklab, var(--accent-2) 40%, transparent));" />
+
+          <!-- Supply: smooth, upward-sloping curve from bottom-left to top-right (mirror of demand) -->
+          <path d="M 92 432 C 192 362, 346 180, 446 110"
+                fill="none" stroke="url(#gSupplyStroke)" stroke-width="4" stroke-linecap="round"
+                style="filter: drop-shadow(0 4px 12px color-mix(in oklab, var(--accent) 40%, transparent));" />
+
+          <!-- Equilibrium guides (curves cross exactly at 269, 271) -->
+          <line x1="269" y1="271" x2="269" y2="450" stroke="currentColor" stroke-opacity="0.34" stroke-dasharray="3 6"/>
+          <line x1="82"  y1="271" x2="269" y2="271" stroke="currentColor" stroke-opacity="0.34" stroke-dasharray="3 6"/>
+
+          <!-- Equilibrium dot with pulse -->
+          <circle cx="269" cy="271" r="22" fill="none" stroke="var(--accent)" stroke-opacity="0.35" stroke-width="1.5">
+            <animate attributeName="r" values="18;26;18" dur="3s" repeatCount="indefinite"/>
+            <animate attributeName="stroke-opacity" values="0.45;0.05;0.45" dur="3s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="269" cy="271" r="9" fill="var(--text)"/>
+          <circle cx="269" cy="271" r="4" fill="var(--bg)"/>
+
+          <!-- axis labels -->
+          <text x="58"  y="56"  fill="currentColor" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.06em">Price</text>
+          <text x="422" y="472" fill="currentColor" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.06em">Quantity</text>
+          <text x="72"  y="275" fill="currentColor" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="12" text-anchor="end">P*</text>
+          <text x="269" y="472" fill="currentColor" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="12" text-anchor="middle">Q*</text>
+        </svg>
+        <div class="tag tag-supply"><span class="dot"></span> Supply</div>
+        <div class="tag tag-demand"><span class="dot"></span> Demand</div>
+        <div class="tag tag-eq"><span class="dot"></span> Equilibrium</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     HOW WE TEACH (mini philosophy strip, helps conversion)
+     ===================================================================== -->
+<section id="how" class="tight" style="background: var(--surface-2); border-block: 1px solid var(--line-soft);">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">How we teach</span>
+        <h2 class="title" style="margin-top: 12px;">Intuition first. Then the exam.</h2>
+      </div>
+      <p class="body">
+        Singapore's classrooms drill keywords, key phrases, and answer structures. That part still matters — but it doesn't <em>stick</em> without intuition first.
+        At AlphaEcons we teach the <em>why</em> before the <em>how</em>: opportunity cost as the reason to ask her out, elasticity as the reason your favourite milk tea won't raise prices, market failure as the reason rush-hour exists. Then we drill the structures that score.
+      </p>
+    </div>
+
+    <div class="syllabus-extras">
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+        <div><h4>Stories before slides</h4><p>Every concept begins with a real-world story. Slides come second.</p></div>
+      </div>
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <div><h4>Mark-by-mark debriefs</h4><p>We rebuild your essays and CSQs by Cambridge's actual rubric, not vibes.</p></div>
+      </div>
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14M22 3h-6a4 4 0 0 0-4 4v14"/></svg></div>
+        <div><h4>Notes you'll actually re-read</h4><p>Short, visual, exam-tuned. No 60-page A4 bricks.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SYLLABUS / WHAT'S COVERED
+     ===================================================================== -->
+<section id="syllabus" class="syllabus">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">What's covered</span>
+        <h2 class="title" style="margin-top: 12px;">Built for the Singapore-Cambridge A-Level.</h2>
+      </div>
+      <p class="body">
+        Full coverage of both papers, in the order your school teaches them. We move fast on what's familiar and slow on what counts — the application bands that decide your grade.
+      </p>
+    </div>
+
+    <div class="syllabus-grid">
+      <!-- H1 -->
+      <article class="sy-card">
+        <span class="level">H1 Economics · 8823</span>
+        <h3>Foundations &amp; one-paper mastery.</h3>
+        <p class="sy-tag-line">For JC students taking Economics as a contrasting subject. Focused, faster, no flab.</p>
+        <ul>
+          <li>The central economic problem &amp; allocation</li>
+          <li>Markets, demand, supply &amp; elasticities</li>
+          <li>Firms and market structures (overview)</li>
+          <li>Market failure &amp; government intervention</li>
+          <li>Macro objectives, AD/AS, policies</li>
+          <li>Globalisation &amp; the Singapore economy</li>
+        </ul>
+        <div class="papers">
+          <span class="chip">Paper 1 — CSQs</span>
+          <span class="chip">Essay structures</span>
+          <span class="chip">Timed practice</span>
+        </div>
+        <div class="sigil" aria-hidden="true"></div>
+      </article>
+
+      <!-- H2 -->
+      <article class="sy-card amber">
+        <span class="level">H2 Economics · 9570</span>
+        <h3>The full picture — micro, macro, both papers.</h3>
+        <p class="sy-tag-line">For students going deep: every theme, every command word, every application band.</p>
+        <ul>
+          <li>Theory of the consumer &amp; firm (micro)</li>
+          <li>Market structures &amp; strategic behaviour</li>
+          <li>Market failure: externalities, public goods, info gaps</li>
+          <li>National income, growth, inflation, unemployment</li>
+          <li>Internal &amp; external balance, BoP, exchange rates</li>
+          <li>Policy analysis &amp; evaluation (the L3 mark range)</li>
+        </ul>
+        <div class="papers">
+          <span class="chip">Paper 1 — CSQs</span>
+          <span class="chip">Paper 2 — Essays</span>
+          <span class="chip">Evaluation drills</span>
+          <span class="chip">Diagram banks</span>
+        </div>
+        <div class="sigil" aria-hidden="true"></div>
+      </article>
+    </div>
+
+    <div class="syllabus-extras five-up">
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div><h4>Small group classes</h4><p>2&ndash;10 students. 1.5&ndash;2 hour weekly sessions. Tight enough for everyone to speak.</p></div>
+      </div>
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><h4>Weekly 1:1 consults</h4><p>Every student gets a private 30-minute slot each week. Bring your worst question.</p></div>
+      </div>
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 14l2 2 4-4"/></svg></div>
+        <div><h4>48-hour marking</h4><p>Hand in an essay or CSQ. Get it back, fully marked, within 48 hours.</p></div>
+      </div>
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3.5-7.1L21 3v6h-6"/></svg></div>
+        <div><h4>Exam-week intensives</h4><p>Promos &amp; prelims sprints. Diagram fluency, timing, marker-eye review.</p></div>
+      </div>
+      <div class="ex-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
+        <div><h4>Telegram support</h4><p>Stuck on a question at 11pm? Photograph it. We'll get back to you.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     TESTIMONIALS / RESULTS (placeholder)
+     ===================================================================== -->
+<section id="results" class="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Results &amp; voices</span>
+        <h2 class="title" style="margin-top: 12px;">Confused walking in. Confident walking out.</h2>
+      </div>
+      <p class="body">
+        Past students, in their own words. They came for the grade &mdash; and left actually <em>understanding</em> what they were taught.
+      </p>
+    </div>
+
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="grade">A <span class="arrow-up">↑</span> <small>from C</small></div>
+        <blockquote>“I used to memorise definitions and pray. Now I actually see how the concepts link &mdash; elasticity, opportunity cost, market failure. Econs went from my most-dreaded paper to the one I looked forward to.”</blockquote>
+        <div class="who">
+          <div class="avatar">A</div>
+          <div class="meta"><strong>Student A</strong><span>Hwa Chong Institution · H2 Economics</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="grade">A <span class="arrow-up">↑</span> <small>from B</small></div>
+        <blockquote>“The lessons piqued my interest in a way school never did. Every concept came with a real story &mdash; you stopped feeling like you were studying. The grade jump came almost as a side effect.”</blockquote>
+        <div class="who">
+          <div class="avatar">B</div>
+          <div class="meta"><strong>Student B</strong><span>Raffles Institution · H2 Economics</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="grade">A <span class="arrow-up">↑</span> <small>from D</small></div>
+        <blockquote>“They don't lecture &mdash; they ask questions until I answer my own. The intuition stuck, and so did the marks. I never thought econs could feel this natural.”</blockquote>
+        <div class="who">
+          <div class="avatar">C</div>
+          <div class="meta"><strong>Student C</strong><span>Eunoia Junior College · H1 Economics</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     FAQ (hidden for now)
+     ===================================================================== -->
+<section id="faq" hidden>
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">FAQ</span>
+        <h2 class="title" style="margin-top: 12px;">Questions, answered.</h2>
+      </div>
+      <p class="body">
+        If yours isn't here, ask it in the consultation. There are no bad questions — there are only questions we haven't drilled into a diagram yet.
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item" data-open="true">
+        <button class="faq-trigger" aria-expanded="true">Where are lessons held?<span class="ico" aria-hidden="true"></span></button>
+        <div class="faq-body"><div><p>Both online (Zoom, with iPad annotation) and in-person around central Singapore. London-based students can join the online cohort. The pedagogy is identical — we built the notes for both formats from day one.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">What does a typical lesson look like?<span class="ico" aria-hidden="true"></span></button>
+        <div class="faq-body"><div><p>90 minutes. We open with a story or a contemporary headline that frames the week's concept, build the framework on the board, then run a past-year question end-to-end against the Cambridge mark scheme. You leave with a 1-page summary and a focused homework set.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">Who's the tutor, and what are their credentials?<span class="ico" aria-hidden="true"></span></button>
+        <div class="faq-body"><div><p>I'm an A-grade A-Level Economics alumnus of the Singaporean system, now based in London on a finance-adjacent role. I've coached JC students through H1 and H2 Economics for 6+ years, including students who went from C/D bands into the A range.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">Is there a free trial?<span class="ico" aria-hidden="true"></span></button>
+        <div class="faq-body"><div><p>Yes — every enquiry begins with a free 30-minute consultation. We diagnose where you are, what's blocking your grade, and whether we're a fit. No commitment, no fee, no hard sell.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">What about pricing &amp; packages?<span class="ico" aria-hidden="true"></span></button>
+        <div class="faq-body"><div><p>I'll walk you through it in the consultation, once we've scoped what you actually need — weekly sessions, exam-sprint intensives, or essay-only critique cycles. No two students get the same plan; pricing follows the plan.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">My child is in Sec 4 — can they start now?<span class="ico" aria-hidden="true"></span></button>
+        <div class="faq-body"><div><p>Absolutely. A pre-JC head-start on demand, supply and the central economic problem pays compound interest — JC1 lecturers move fast. We run light foundation sessions in the Sec 4 holiday window.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SIGN-UP (multi-step wizard)
+     ===================================================================== -->
+<section id="signup" class="signup">
+  <div class="container">
+    <div class="signup-head">
+      <span class="eyebrow">Free consultation</span>
+      <h2 class="title">Let's talk.</h2>
+      <p class="signup-lede">
+        Nine quick questions. Takes a minute. We'll be in touch within 24 hours via whichever channel you prefer &mdash; and we'll book you in for a free 30-minute call from there.
+      </p>
+    </div>
+
+    <div id="wizard-root"><!-- React mounts here --></div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     FOOTER
+     ===================================================================== -->
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div class="col">
+        <a href="#top" class="brand" style="margin-bottom: 16px;">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/logo-mark.png" alt="" width="40" height="40" />
+          </span>
+          <span class="brand-word"><span class="word-a">alpha</span><span class="word-b">econs</span></span>
+        </a>
+        <p>Economics tuition for Singaporean JC students. Built on intuition. Drilled for the A.</p>
+      </div>
+      <div class="col">
+        <h5>Pages</h5>
+        <ul>
+          <li><a href="#how">How we teach</a></li>
+          <li><a href="#syllabus">Syllabus</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#wizard-root">Sign up</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hello@alphaecons.sg">hello@alphaecons.sg</a></li>
+          <li><a href="https://t.me/alphaecons" target="_blank" rel="noopener">Telegram @alphaecons</a></li>
+          <li><a href="https://wa.me/6500000000" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5>Social</h5>
+        <ul>
+          <li><a href="https://instagram.com/alphaecons" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://tiktok.com/@alphaecons" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://xiaohongshu.com/" target="_blank" rel="noopener">小红书 / RedNote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 AlphaEcons · Made for Singapore JC students</div>
+      <div>Privacy · Terms</div>
+    </div>
+  </div>
+</footer>
+
+<!-- =====================================================================
+     SCRIPTS
+     ===================================================================== -->
+<!-- React + Babel for wizard + tweaks panel -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="wizard.jsx"></script>
+
+<!-- vanilla JS: nav scrolled, theme toggle, FAQ accordions -->
+<script>
+  // Nav scrolled state
+  const nav = document.getElementById("topnav");
+  const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 8);
+  document.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Theme toggle
+  const toggle = document.getElementById("themeToggle");
+  toggle.addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    const next = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("alpha-theme", next); } catch {}
+    // sync tweaks state if mounted
+    window.dispatchEvent(new CustomEvent("alpha:theme-changed", { detail: next }));
+  });
+
+  // Listen to system pref changes when user hasn't picked
+  if (window.matchMedia) {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+      try {
+        if (localStorage.getItem("alpha-theme") === null) {
+          document.documentElement.setAttribute("data-theme", e.matches ? "dark" : "light");
+        }
+      } catch {}
+    });
+  }
+
+  // FAQ accordions
+  document.querySelectorAll(".faq-item").forEach((item) => {
+    const btn = item.querySelector(".faq-trigger");
+    btn.addEventListener("click", () => {
+      const open = item.getAttribute("data-open") === "true";
+      item.setAttribute("data-open", open ? "false" : "true");
+      btn.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+  });
+</script>
+
+</body>
+</html>
