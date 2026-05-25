@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://alphaecons.sg";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://alphaecons.com";
 const title = "AlphaEcons — Singapore's most engaging JC Economics tuition";
 const description =
   "H1 & H2 A-Level Economics tuition for JC students in Singapore. Concepts taught intuitively, exam structure mastered methodically.";

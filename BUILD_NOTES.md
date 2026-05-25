@@ -153,6 +153,15 @@ Before deploying:
 
 8. **Replace placeholder testimonials and contact links** once real ones exist.
 
+## Pre-launch KIV / TODO
+
+- Replace placeholder testimonials before final launch. Current testimonial names,
+  schools, and grade jumps are placeholders.
+- Replace placeholder social links before final launch. Current Instagram, TikTok,
+  and RedNote URLs are placeholders.
+- Review Privacy and Terms pages before final launch for Singapore PDPA fit,
+  consent wording, data-retention expectations, and operator contact details.
+
 ---
 
 ## Known-good behaviour to preserve

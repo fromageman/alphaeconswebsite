@@ -5,7 +5,7 @@ import { NavScroll } from "@/components/NavScroll";
 import { SignupWizard } from "@/components/SignupWizard";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://alphaecons.sg";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://alphaecons.com";
 
 function ArrowIcon() {
   return (
@@ -396,7 +396,6 @@ function Footer() {
             <ul>
               <li><a href="mailto:hello@alphaecons.sg">hello@alphaecons.sg</a></li>
               <li><a href="https://t.me/alphaecons" target="_blank" rel="noopener">Telegram @alphaecons</a></li>
-              <li><a href="https://wa.me/6500000000" target="_blank" rel="noopener">WhatsApp</a></li>
             </ul>
           </div>
           <div className="col">
