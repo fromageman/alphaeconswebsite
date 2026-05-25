@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { createClient } from "@supabase/supabase-js";
-import { type NextRequest, NextResponse } from "next/server";
+import { after, type NextRequest, NextResponse } from "next/server";
 import { signupSchema, type SignupPayload } from "@/lib/signup-schema";
 
 export const runtime = "nodejs";
@@ -150,9 +150,9 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    void sendTelegramNotification(parsed.data).catch((error) => {
+    after(() => sendTelegramNotification(parsed.data).catch((error) => {
       console.error("Telegram notification failed", error);
-    });
+    }));
 
     return NextResponse.json({ ok: true });
   } catch (error) {
